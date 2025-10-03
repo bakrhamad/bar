@@ -1,0 +1,4 @@
+/* Basic styles */
+body { margin:0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f8fafc; color:#0f172a; }
+input, select, button { padding:8px; border:1px solid #e5e7eb; border-radius:6px; }
+table th, table td { border-bottom:1px solid #e6eef2; }
